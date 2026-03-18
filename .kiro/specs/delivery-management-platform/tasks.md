@@ -73,7 +73,7 @@ Incremental implementation of the cloud-native delivery management platform. Tas
   - Ensure all tests pass, ask the user if questions arise.
 
 
-- [ ] 12. Backend shared utilities layer
+- [x] 12. Backend shared utilities layer
   - Implement `backend/layers/common/utils/response.py` — standard Lambda response builder (status code, CORS headers, JSON body)
   - Implement `backend/layers/common/utils/auth.py` — JWT claim extractor (group, sub, custom attributes) from API Gateway event
   - Implement `backend/layers/common/utils/validation.py` — input sanitisation helpers (string length, regex, allowed values) to prevent injection
@@ -81,7 +81,7 @@ Incremental implementation of the cloud-native delivery management platform. Tas
   - Implement `backend/layers/common/utils/secrets.py` — Secrets Manager client with module-level cache (60-second TTL)
   - _Requirements: 21.4, 21.3_
 
-- [ ] 13. `cognito-trigger` Lambda — pre-token-generation and account lockout
+- [x] 13. `cognito-trigger` Lambda — pre-token-generation and account lockout
   - Implement `backend/lambdas/cognito_trigger/handler.py` injecting `cognito:groups`, `profile_status`, and `zone_id` custom claims into the JWT at pre-token-generation
   - Implement failed-login counter: increment `failed_attempts` in DynamoDB on `USER_MIGRATION` / auth failure events; after 5 failures set Cognito user status to `FORCE_CHANGE_PASSWORD` and emit `account.locked` to EventBridge
   - _Requirements: 21.5, 15.2_
