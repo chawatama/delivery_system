@@ -1,0 +1,6 @@
+pytest>=7.4
+hypothesis>=6.82
+black>=23.0
+ruff>=0.1
+moto[dynamodb,s3,sns,sqs,secretsmanager,cognitoidp]>=4.2
+boto3>=1.28
